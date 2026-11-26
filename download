@@ -1,0 +1,14 @@
+# Εκτελέσιμα
+uniroll
+*.exe
+*.o
+*.out
+
+# Αρχεία δεδομένων που δημιουργεί η εφαρμογή
+*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
